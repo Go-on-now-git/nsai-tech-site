@@ -1,0 +1,31 @@
+# NSAI — Not So Artificial Intelligence
+
+> NSAI builds autonomous AI agents and automation products for small businesses. NSAI is a division of Not So Holdings LLC, based in Wesley Chapel, Florida.
+
+## Entity
+
+- Brand: NSAI (Not So Artificial Intelligence)
+- Legal entity: Not So Holdings LLC (Florida LLC, Document #L26000111435)
+- Founder: Justin Perry
+- Contact: nub@nsai.tech
+
+## Flagship product: NUB — NSAI Ultrabot
+
+An autonomous AI operator that runs 24/7 on your own device, handling follow-ups, research, scheduling, and business execution.
+
+- NUB Installer: $197 one-time. Self-hosted; bring your own Anthropic API key.
+- NUB + Onboarding: $297 one-time. Adds a 1-hour setup call and 30 days of support.
+- NSAI Operator: $297/month. Fully managed — NSAI runs it for you.
+
+## Pages
+
+- [Home](https://nsai.tech/): What NSAI is, live demo, pricing, and FAQ.
+- [Marketplace](https://nsai.tech/marketplace/): Digital products and services.
+- [QueryForge](https://nsai.tech/queryforge/): Public-information research toolkit that runs in the browser.
+- [SWEEP](https://nsai.tech/sweep/): Workflow and intelligence suite.
+- [Live Demo](https://nsai.tech/demo/): See NSAI handle a scenario for your role.
+- [808 Shaper Pro](https://nsai.tech/808/): Drum machine and one-shot exporter from the NSAI Beat Lab.
+- [Offers](https://nsai.tech/offers.html): Partner offers.
+- [Blog](https://nsai.tech/blog/): Notes on AI automation and local models.
+- [Terms of Service](https://nsai.tech/terms/): The terms for this site, operated by Not So Holdings LLC.
+- [Privacy Policy](https://nsai.tech/privacy/): What this site collects and what it does not.

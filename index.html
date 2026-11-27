@@ -44,10 +44,23 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://nsai.tech/#holding",
+      "name": "Not So Holdings LLC",
+      "identifier": "L26000111435",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Wesley Chapel",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      }
+    },
+    {
       "@type": "LocalBusiness",
       "@id": "https://nsai.tech/#org",
       "name": "NSAI — Not So Artificial Intelligence",
       "alternateName": "Not So Holdings LLC",
+      "parentOrganization": { "@id": "https://nsai.tech/#holding" },
       "url": "https://nsai.tech",
       "logo": { "@type": "ImageObject", "url": "https://nsai.tech/og-image.png" },
       "image": "https://nsai.tech/og-image.png",
@@ -84,12 +97,7 @@
       "url": "https://nsai.tech",
       "name": "NSAI — AI Automation for Small Business",
       "publisher": { "@id": "https://nsai.tech/#org" },
-      "inLanguage": "en-US",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": { "@type": "EntryPoint", "urlTemplate": "https://nsai.tech/?q={search_term_string}" },
-        "query-input": "required name=search_term_string"
-      }
+      "inLanguage": "en-US"
     },
     {
       "@type": "WebPage",
@@ -119,16 +127,6 @@
       ],
       "description": "Autonomous AI operator that runs 24/7 on your own device. Handles business comms, follow-ups, research, scheduling, and execution.",
       "url": "https://nsai.tech"
-    },
-    {
-      "@type": "VideoObject",
-      "name": "NSAI — AI Automation for Small Business",
-      "description": "Watch NUB, the NSAI Ultrabot, handle real business tasks autonomously in real time.",
-      "thumbnailUrl": "https://nsai.tech/og-image.png",
-      "uploadDate": "2026-01-01T00:00:00+00:00",
-      "embedUrl": "https://www.youtube.com/embed/nsaitech",
-      "publisher": { "@id": "https://nsai.tech/#org" },
-      "url": "https://youtube.com/@nsaitech"
     },
     {
       "@type": "HowTo",
@@ -589,7 +587,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
     <div class="stat-bar">
       <div class="stat-item"><div class="stat-val">24/7</div><div class="stat-lbl">Always On</div></div>
       <div class="stat-item"><div class="stat-val">10+</div><div class="stat-lbl">Live Products</div></div>
-      <div class="stat-item"><div class="stat-val">$0</div><div class="stat-lbl">AI Hourly Cost</div></div>
+      <div class="stat-item"><div class="stat-val">$0</div><div class="stat-lbl">Platform Markup</div></div>
       <div class="stat-item"><div class="stat-val">2hrs</div><div class="stat-lbl">To Deploy</div></div>
     </div>
   </div>
@@ -1167,7 +1165,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
         <a href="https://youtube.com/@nsaitech" target="_blank">YouTube</a>
         <a href="https://twitch.tv/nsai_nub" target="_blank">Twitch</a>
         <a href="https://notsoinc.gumroad.com" target="_blank">Gumroad</a>
-        <a href="https://notsoinc.com" target="_blank">Not So Holdings</a>
+        <span style="font-size:0.82rem;color:var(--text-muted)">Not So Holdings</span>
         <a href="https://notsoinc.org" target="_blank">Ministry</a>
       </div>
     </div>
