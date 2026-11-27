@@ -22,12 +22,15 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Google Dorking Engine","applicationCategory":"SecurityApplication","applicationSubCategory":"OSINT Tool","operatingSystem":"Any (browser-based)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Transform natural language security intent into precision Google dork queries. Automated OSINT reconnaissance with concurrent search execution and smart deduplication.","url":"https://nsai.tech/ai-dorking/","publisher":{"@type":"Organization","name":"NSAI — Not So Artificial Intelligence","url":"https://nsai.tech"}}</script>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-  background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 100%);
-  color: #e0e6ed;
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #1A1D24 0%, #20242D 100%);
+  color: #F7F2EC;
   line-height: 1.6;
   min-height: 100vh;
 }
@@ -41,13 +44,13 @@ header {
 h1 {
   font-size: 3.5rem;
   margin-bottom: 20px;
-  background: linear-gradient(135deg, #00d9ff, #0099ff);
+  background: linear-gradient(135deg, #9DB9FE, #5C8EFD);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.subtitle { font-size: 1.3rem; color: #a0aec0; margin-bottom: 40px; }
+.subtitle { font-size: 1.3rem; color: #B4AC9E; margin-bottom: 40px; }
 
 .grid {
   display: grid;
@@ -57,8 +60,8 @@ h1 {
 }
 
 .card {
-  background: rgba(30, 41, 82, 0.5);
-  border: 1px solid rgba(0, 217, 255, 0.2);
+  background: rgba(32, 36, 45, 0.5);
+  border: 1px solid rgba(92,142,253, 0.2);
   border-radius: 12px;
   padding: 30px;
   backdrop-filter: blur(10px);
@@ -66,39 +69,39 @@ h1 {
 }
 
 .card:hover {
-  border-color: rgba(0, 217, 255, 0.5);
-  background: rgba(30, 41, 82, 0.8);
+  border-color: rgba(92,142,253, 0.5);
+  background: rgba(32, 36, 45, 0.8);
   transform: translateY(-5px);
 }
 
 .card h2 {
-  color: #00d9ff;
+  color: #5C8EFD;
   margin-bottom: 15px;
   font-size: 1.5rem;
 }
 
-.card p { color: #cbd5e0; margin-bottom: 10px; }
+.card p { color: #D8D4C8; margin-bottom: 10px; }
 
 .code-block {
   background: rgba(0, 0, 0, 0.3);
-  border-left: 3px solid #00d9ff;
+  border-left: 3px solid #5C8EFD;
   padding: 15px;
   border-radius: 6px;
-  font-family: 'Monaco', 'Courier New', monospace;
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace;
   font-size: 0.9rem;
   margin-top: 20px;
   overflow-x: auto;
 }
 
 .features {
-  background: rgba(30, 41, 82, 0.3);
-  border: 1px solid rgba(0, 217, 255, 0.2);
+  background: rgba(32, 36, 45, 0.3);
+  border: 1px solid rgba(92,142,253, 0.2);
   border-radius: 12px;
   padding: 40px;
   margin: 60px 0;
 }
 
-.features h2 { color: #00d9ff; margin-bottom: 30px; font-size: 2rem; }
+.features h2 { color: #5C8EFD; margin-bottom: 30px; font-size: 2rem; }
 
 .features-list {
   display: grid;
@@ -110,26 +113,26 @@ h1 {
   padding: 20px;
   background: rgba(0, 0, 0, 0.2);
   border-radius: 8px;
-  border-left: 3px solid #0099ff;
+  border-left: 3px solid #5C8EFD;
 }
 
-.feature-item strong { color: #00d9ff; }
+.feature-item strong { color: #5C8EFD; }
 
 .cta-section {
   text-align: center;
   margin: 60px 0;
   padding: 40px;
-  background: linear-gradient(135deg, rgba(0, 217, 255, 0.1), rgba(0, 153, 255, 0.1));
+  background: linear-gradient(135deg, rgba(92,142,253, 0.1), rgba(92,142,253, 0.1));
   border-radius: 12px;
-  border: 1px solid rgba(0, 217, 255, 0.2);
+  border: 1px solid rgba(92,142,253, 0.2);
 }
 
-.cta-section h2 { color: #00d9ff; margin-bottom: 20px; }
+.cta-section h2 { color: #5C8EFD; margin-bottom: 20px; }
 
 .btn {
   display: inline-block;
-  background: linear-gradient(135deg, #00d9ff, #0099ff);
-  color: #0a0e27;
+  background: linear-gradient(135deg, #9DB9FE, #5C8EFD);
+  color: #1A1D24;
   padding: 12px 30px;
   border-radius: 6px;
   text-decoration: none;
@@ -152,18 +155,18 @@ h1 {
 
 .stat {
   padding: 20px;
-  background: rgba(0, 217, 255, 0.1);
+  background: rgba(92,142,253, 0.1);
   border-radius: 8px;
 }
 
 .stat-value {
   font-size: 2rem;
-  color: #00d9ff;
+  color: #5C8EFD;
   font-weight: bold;
   margin-bottom: 10px;
 }
 
-.stat-label { color: #a0aec0; }
+.stat-label { color: #B4AC9E; }
 
 .tech-stack {
   background: rgba(0, 0, 0, 0.2);
@@ -172,7 +175,7 @@ h1 {
   margin: 30px 0;
 }
 
-.tech-stack h3 { color: #00d9ff; margin-bottom: 15px; }
+.tech-stack h3 { color: #5C8EFD; margin-bottom: 15px; }
 
 .tech-items {
   display: flex;
@@ -181,26 +184,27 @@ h1 {
 }
 
 .tech-tag {
-  background: rgba(0, 217, 255, 0.2);
-  color: #00d9ff;
+  background: rgba(92,142,253, 0.2);
+  color: #5C8EFD;
   padding: 8px 16px;
   border-radius: 20px;
   font-size: 0.9rem;
-  border: 1px solid rgba(0, 217, 255, 0.4);
+  border: 1px solid rgba(92,142,253, 0.4);
 }
 
 footer {
   text-align: center;
   margin-top: 80px;
   padding-top: 40px;
-  border-top: 1px solid rgba(0, 217, 255, 0.2);
-  color: #64748b;
+  border-top: 1px solid rgba(92,142,253, 0.2);
+  color: #948C7E;
 }
 
 @media (max-width: 768px) {
   h1 { font-size: 2rem; }
   .grid { grid-template-columns: 1fr; }
 }
+h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; }
 </style>
 </head>
 <body>
@@ -328,7 +332,7 @@ python3 cli.py "misconfigured databases" --format markdown --output report.md
       </div>
     </div>
 
-    <h3 style="color: #00d9ff; margin-top: 30px;">Operation Workflow</h3>
+    <h3 style="color: #5C8EFD; margin-top: 30px;">Operation Workflow</h3>
     <div class="code-block">
 [USER INPUT: "find vulnerable MCA targets"]
            ↓
@@ -347,7 +351,7 @@ python3 cli.py "misconfigured databases" --format markdown --output report.md
 [OUTPUT: JSON/CSV/Markdown with top 50 findings]
     </div>
 
-    <h3 style="color: #00d9ff; margin-top: 30px;">Cost & Performance</h3>
+    <h3 style="color: #5C8EFD; margin-top: 30px;">Cost & Performance</h3>
     <div class="code-block">
 Generate mode (dorks only):      ~2s,  ~$0.00001 (1 Haiku call)
 Search execution (8 dorks):      ~8s,  $0 (DuckDuckGo free)
@@ -409,7 +413,8 @@ result = await dorking_loop("your intent", mode="iterate", iterations=2)
 
   <footer>
     <p>🚀 AI Google Dorking Engine v1.0 — Part of the NSAI ecosystem</p>
-    <p>© 2026 Not So Holdings LLC | <a href="https://nsai.tech/" style="color: #00d9ff;">NSAI.tech</a></p>
+    <p>© 2026 Not So Holdings LLC | <a href="https://nsai.tech/" style="color: #5C8EFD;">NSAI.tech</a> · <a href="/terms/" style="color: #5C8EFD;">Terms</a> · <a href="/privacy/" style="color: #5C8EFD;">Privacy</a></p>
+    <p>NSAI is a division of Not So Holdings LLC.</p>
   </footer>
 
 </div>

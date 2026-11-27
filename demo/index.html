@@ -5,20 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NSAI Live Demo — See It Work For You</title>
 <meta name="description" content="Watch NUB analyze a real business challenge live. Type your biggest time-waster and get an AI operations breakdown in seconds.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #0a0a0b; --bg-card: #111113; --bg-card-hover: #18181b;
-  --border: #27272a; --text: #fafafa; --text-dim: #a1a1aa; --text-muted: #71717a;
-  --accent: #f97316; --accent-glow: rgba(249,115,22,0.15);
+  --bg: #1A1D24; --bg-card: #20242D; --bg-card-hover: #262B35;
+  --border: #262B35; --text: #F7F2EC; --text-dim: #B4AC9E; --text-muted: #948C7E;
+  --accent: #5C8EFD; --accent-glow: rgba(92,142,253,0.15);
   --accent2: #3b82f6; --accent3: #10b981;
-  --gradient: linear-gradient(135deg, #f97316, #fb923c, #f59e0b);
+  --gradient: linear-gradient(135deg, #1E3FA0, #5C8EFD, #9DB9FE);
 }
 * { margin:0; padding:0; box-sizing:border-box; }
-body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+body { font-family: 'Manrope', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
 
 nav {
-  padding: 16px 32px; background: rgba(10,10,11,0.9);
+  padding: 16px 32px; background: rgba(26,29,36,0.9);
   border-bottom: 1px solid var(--border);
   display: flex; align-items: center; justify-content: space-between;
 }
@@ -44,18 +44,18 @@ nav {
 .form-group { display: flex; flex-direction: column; gap: 8px; }
 .form-group label { font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-dim); }
 select, input[type=text] {
-  background: #18181b; border: 1px solid var(--border);
+  background: #262B35; border: 1px solid var(--border);
   color: var(--text); padding: 12px 14px; border-radius: 10px;
-  font-size: 0.9rem; font-family: 'Inter', sans-serif;
+  font-size: 0.9rem; font-family: 'Manrope', sans-serif;
   outline: none; transition: border-color 0.2s;
   -webkit-appearance: none;
 }
 select:focus, input[type=text]:focus { border-color: var(--accent); }
-select option { background: #18181b; }
+select option { background: #262B35; }
 .run-btn {
   width: 100%; padding: 14px; border-radius: 12px;
   background: var(--gradient); color: #000;
-  font-weight: 700; font-size: 1rem; font-family: 'Inter', sans-serif;
+  font-weight: 700; font-size: 1rem; font-family: 'Manrope', sans-serif;
   border: none; cursor: pointer; margin-top: 8px;
   transition: transform 0.2s, box-shadow 0.2s;
 }
@@ -72,13 +72,13 @@ select option { background: #18181b; }
 }
 .terminal-bar {
   display: flex; align-items: center; gap: 8px;
-  padding: 12px 16px; background: #18181b;
+  padding: 12px 16px; background: #262B35;
   border-bottom: 1px solid var(--border);
 }
 .dot { width: 10px; height: 10px; border-radius: 50%; }
 .dot.r { background: #ef4444; } .dot.y { background: #eab308; } .dot.g { background: #22c55e; }
-.terminal-title { flex:1; text-align:center; font-size:0.75rem; color:var(--text-muted); font-family:'JetBrains Mono',monospace; }
-.terminal-body { padding: 24px; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; line-height: 1.9; min-height: 300px; }
+.terminal-title { flex:1; text-align:center; font-size:0.75rem; color:var(--text-muted); font-family:ui-monospace, 'SFMono-Regular', Menlo, monospace; }
+.terminal-body { padding: 24px; font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 0.85rem; line-height: 1.9; min-height: 300px; }
 .line { display: block; }
 .line.hidden { display: none; }
 .prompt { color: var(--accent); }
@@ -104,6 +104,7 @@ select option { background: #18181b; }
 }
 
 @media(max-width:600px) { .form-row { grid-template-columns: 1fr; } }
+h1, h2 { font-family: 'Fraunces', Georgia, serif; }
 </style>
 </head>
 <body>
@@ -431,5 +432,6 @@ function runDemo() {
   });
 }
 </script>
+<footer style="border-top:1px solid rgba(92,142,253,0.14);padding:28px 24px;text-align:center;font-family:'Manrope',sans-serif"><div style="color:#948C7E;font-size:0.8rem">© 2026 Not So Holdings LLC</div><div style="color:#948C7E;font-size:0.8rem;margin-top:4px">NSAI is a division of Not So Holdings LLC.</div><div style="margin-top:8px;font-size:0.8rem"><a href="/terms/" style="color:#9DB9FE;text-decoration:none">Terms</a> · <a href="/privacy/" style="color:#9DB9FE;text-decoration:none">Privacy</a></div></footer>
 </body>
 </html>
