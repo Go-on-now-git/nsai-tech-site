@@ -11,7 +11,7 @@
 <style>
   :root {
     --bg: #1A1D24; --bg-card: #20242D; --border: rgba(92,142,253,0.14);
-    --text: #F7F2EC; --text-dim: #B4AC9E; --text-muted: #948C7E;
+    --text: #F7F2EC; --text-dim: #B4AC9E; --text-muted: #D8D4C8;
     --blue: #5C8EFD; --blue2: #9DB9FE; --deep: #1E3FA0;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -41,9 +41,13 @@
   .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
   .footer-links a { font-size: 0.82rem; color: var(--text-muted); text-decoration: none; }
   .footer-links a:hover { color: var(--blue2); }
+  .skip-link { position: absolute; left: -9999px; top: 0; background: var(--deep); color: #fff; padding: 10px 18px; z-index: 200; border-radius: 0 0 8px 0; font-size: 0.85rem; font-weight: 700; }
+  .skip-link:focus { left: 0; }
+  :focus-visible { outline: 2px solid #5C8EFD !important; outline-offset: 2px; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <nav>
   <div class="nav-inner">
     <a class="logo" href="/">nsai<span style="color:var(--blue)">.</span><span class="logo-sub">Not So Artificial Intelligence</span></a>
@@ -55,27 +59,25 @@
     </div>
   </div>
 </nav>
-<main>
+<main id="main">
   <div class="container">
     <div class="kicker">Not So Holdings LLC</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective November 27, 2026</p>
+    <p class="updated">Effective December 3, 2026</p>
 
     <h2>Who this covers</h2>
     <p>This policy covers nsai.tech, operated by <strong style="color:var(--text)">Not So Holdings LLC</strong>. NSAI (Not So Artificial Intelligence) is a division of Not So Holdings LLC.</p>
 
     <h2>What we collect</h2>
     <ul>
-      <li><strong style="color:var(--text)">What you send us.</strong> Messages through the site's chat, emails you write to us, and anything you tell us while arranging services.</li>
-      <li><strong style="color:var(--text)">Purchases.</strong> Digital products are sold through Gumroad. Gumroad processes your payment and shares order details with us (name, email, product). We never see or store your full card number.</li>
+      <li><strong style="color:var(--text)">What you send us.</strong> Messages through the site's chat, the homepage demo form, emails you write to us, and anything you tell us while arranging services. The chat widget and demo form send what you type to our AI service (a Cloudflare Worker) to generate a response.</li>
+      <li><strong style="color:var(--text)">Purchases.</strong> Digital products are sold through Gumroad, and some products can also be bought through PayPal buttons on this site. Gumroad or PayPal processes your payment and shares order details with us (name, email, product). We never see or store your full card number.</li>
       <li><strong style="color:var(--text)">Server logs.</strong> Our hosting provider keeps standard logs (IP address, browser type, pages visited, timestamps) to run and secure the site.</li>
     </ul>
 
-    <h2>What stays on your device</h2>
-    <p>Some free tools on this site, such as QueryForge, store your work in your own browser's local storage so it is there when you come back. That data stays on your device. We do not receive it, and clearing your browser data removes it.</p>
-
-    <h2>Trackers</h2>
-    <p>This site does not run advertising trackers, and we do not sell personal information. Fonts are loaded from Google Fonts, which receives the standard request data (such as your IP address) needed to serve the font files.</p>
+    <h2>Cookies and trackers</h2>
+    <p>This site does not set first-party tracking cookies, does not run advertising trackers, and we do not sell personal information. Some free tools on this site, such as QueryForge, store your work in your own browser's local storage so it is there when you come back. That data stays on your device. We do not receive it, and clearing your browser data removes it.</p>
+    <p>Some third-party scripts loaded on this site may set their own cookies or receive standard request data (such as your IP address) under their own policies: the PayPal SDK behind the buy buttons on the homepage, Google Fonts, which serves the site's fonts, and the JSZip library loaded from cdnjs on the 808 tool page.</p>
 
     <h2>How we use it</h2>
     <ul>
@@ -85,7 +87,7 @@
     </ul>
 
     <h2>Sharing</h2>
-    <p>We share information only with the providers needed to run the site and deliver what you bought (hosting, email, Gumroad for checkout), or when the law requires it. Nothing beyond that.</p>
+    <p>We share information only with the providers needed to run the site and deliver what you bought (hosting, email, Gumroad and PayPal for checkout, and the AI service behind the demo and chat), or when the law requires it. Nothing beyond that.</p>
 
     <h2>Your choices</h2>
     <p>Email <a href="mailto:nub@nsai.tech">nub@nsai.tech</a> to ask what information we hold about you, to correct it, or to have it deleted. We will respond within a reasonable time.</p>

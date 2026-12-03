@@ -64,7 +64,7 @@
       "url": "https://nsai.tech",
       "logo": { "@type": "ImageObject", "url": "https://nsai.tech/og-image.png" },
       "image": "https://nsai.tech/og-image.png",
-      "description": "NSAI builds autonomous AI agents and automation products for small businesses. Deploy your own AI operator in hours — handles follow-ups, research, scheduling, and execution 24/7.",
+      "description": "NSAI builds autonomous AI agents and automation products for small businesses. Deploy your own AI operator on your own hardware — handles follow-ups, research, scheduling, and execution 24/7.",
       "founder": { "@type": "Person", "name": "Justin Perry", "jobTitle": "Founder" },
       "address": {
         "@type": "PostalAddress",
@@ -87,7 +87,7 @@
         "name": "NSAI Products",
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NSAI Operator", "description": "Fully managed autonomous AI agent — handles comms, scheduling, research 24/7" }, "price": "297", "priceCurrency": "USD", "priceSpecification": { "@type": "RecurringPayment" } },
-          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "NUB Installer", "description": "Deploy your own AI operator on any device in under 2 hours" }, "price": "197", "priceCurrency": "USD" }
+          { "@type": "Offer", "itemOffered": { "@type": "SoftwareApplication", "name": "NUB Installer", "description": "Deploy your own AI operator on any device" }, "price": "197", "priceCurrency": "USD" }
         ]
       }
     },
@@ -131,7 +131,7 @@
     {
       "@type": "HowTo",
       "name": "How to Deploy Your Own AI Business Operator",
-      "description": "Set up NUB, your autonomous AI agent, in under 2 hours on any device.",
+      "description": "Set up NUB, your autonomous AI agent, on any device.",
       "totalTime": "PT2H",
       "estimatedCost": { "@type": "MonetaryAmount", "currency": "USD", "value": "197" },
       "step": [
@@ -163,7 +163,7 @@
         {
           "@type": "Question",
           "name": "What tasks can AI automate for my small business?",
-          "acceptedAnswer": { "@type": "Answer", "text": "NUB handles: client follow-ups and email sequences, competitor and market research, meeting scheduling, data entry and reporting, social media monitoring, invoice tracking, lead qualification, and custom workflows via n8n. The average business owner saves 15-20 hours per week." }
+          "acceptedAnswer": { "@type": "Answer", "text": "NUB handles: client follow-ups and email sequences, competitor and market research, meeting scheduling, data entry and reporting, social media monitoring, invoice tracking, lead qualification, and custom workflows via n8n. The busywork that eats an owner's week is exactly what it takes over." }
         },
         {
           "@type": "Question",
@@ -183,7 +183,7 @@
         {
           "@type": "Question",
           "name": "How long does it take to set up an AI agent for my business?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Most users are fully operational in under 2 hours. The installer handles Node.js, PM2, and all dependencies automatically. You just provide your Anthropic API key, set a PIN, and NUB starts working immediately." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Most users are up and running the same day. The installer handles Node.js, PM2, and all dependencies automatically. You just provide your Anthropic API key, set a PIN, and NUB starts working immediately." }
         }
       ]
     }
@@ -203,7 +203,7 @@
   --border2: rgba(92,142,253,0.24);
   --text: #F7F2EC;
   --text-dim: #B4AC9E;
-  --text-muted: #948C7E;
+  --text-muted: #D8D4C8;
   --blue: #5C8EFD;
   --blue2: #9DB9FE;
   --blue-bright: #5C8EFD;
@@ -541,9 +541,13 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
 .footer-links a { font-size: 0.82rem; color: var(--text-muted); text-decoration: none; }
 .footer-links a:hover { color: var(--blue2); }
 .footer-copy { font-size: 0.78rem; color: var(--text-muted); }
+.skip-link { position: absolute; left: -9999px; top: 0; background: #1E3FA0; color: #fff; padding: 10px 18px; z-index: 200; border-radius: 0 0 8px 0; font-size: 0.85rem; font-weight: 700; text-decoration: none; }
+.skip-link:focus { left: 0; }
+:focus-visible { outline: 2px solid #5C8EFD !important; outline-offset: 2px; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV -->
 <nav>
@@ -569,6 +573,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
     <a class="nav-cta" href="https://notsoinc.gumroad.com/l/knbdwb" target="_blank" rel="noopener">Get the Free Kit →</a>
   </div>
 </nav>
+<main id="main">
 
 <!-- HERO -->
 <section class="hero">
@@ -586,9 +591,9 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
     </div>
     <div class="stat-bar">
       <div class="stat-item"><div class="stat-val">24/7</div><div class="stat-lbl">Always On</div></div>
-      <div class="stat-item"><div class="stat-val">10+</div><div class="stat-lbl">Live Products</div></div>
+      <div class="stat-item"><div class="stat-val">9</div><div class="stat-lbl">Live Products</div></div>
       <div class="stat-item"><div class="stat-val">$0</div><div class="stat-lbl">Platform Markup</div></div>
-      <div class="stat-item"><div class="stat-val">2hrs</div><div class="stat-lbl">To Deploy</div></div>
+      <div class="stat-item"><div class="stat-val">Same-Day</div><div class="stat-lbl">To Deploy</div></div>
     </div>
   </div>
 </section>
@@ -599,13 +604,13 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
     <div class="section-head center">
       <div class="section-label">Biggest Time Wasters</div>
       <h2 class="section-title">What's Eating Your Week?</h2>
-      <p class="section-sub">The average business owner wastes 20+ hours a week on tasks AI can handle. Here's what NSAI kills.</p>
+      <p class="section-sub">Follow-ups, research, scheduling, data entry — the busywork eats your week alive, and most of it can be handed off. Here's what NSAI kills.</p>
     </div>
     <div class="wasters-grid">
       <div class="waster-card">
         <div class="waster-header">
           <div class="waster-icon">📧</div>
-          <div class="waster-time">~6 hrs/week</div>
+          <div class="waster-time">Daily drain</div>
         </div>
         <div class="waster-title">Follow-Ups & Cold Outreach</div>
         <div class="waster-desc">Writing the same messages, forgetting to follow up, leads going cold because you got busy. This is pure automation territory.</div>
@@ -614,7 +619,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
       <div class="waster-card">
         <div class="waster-header">
           <div class="waster-icon">📰</div>
-          <div class="waster-time">~4 hrs/week</div>
+          <div class="waster-time">Every morning</div>
         </div>
         <div class="waster-title">Morning Research & Market Briefs</div>
         <div class="waster-desc">Scrolling news, pulling numbers, building the same morning brief manually. An AI can do this before you wake up.</div>
@@ -623,7 +628,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
       <div class="waster-card">
         <div class="waster-header">
           <div class="waster-icon">🗓️</div>
-          <div class="waster-time">~3 hrs/week</div>
+          <div class="waster-time">All week</div>
         </div>
         <div class="waster-title">Scheduling Back-and-Forth</div>
         <div class="waster-desc">"Does Tuesday work?" — "How about Wednesday?" — "Actually can we do Thursday?" This should be one link.</div>
@@ -632,7 +637,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
       <div class="waster-card">
         <div class="waster-header">
           <div class="waster-icon">📋</div>
-          <div class="waster-time">~5 hrs/week</div>
+          <div class="waster-time">Every week</div>
         </div>
         <div class="waster-title">Manual Data Entry & Reporting</div>
         <div class="waster-desc">Copy-pasting between apps, building the same reports, manually logging transactions. Connect once, automate forever.</div>
@@ -641,7 +646,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
       <div class="waster-card">
         <div class="waster-header">
           <div class="waster-icon">🔍</div>
-          <div class="waster-time">~4 hrs/week</div>
+          <div class="waster-time">Manual grind</div>
         </div>
         <div class="waster-title">Competitor & Client Research</div>
         <div class="waster-desc">Manually digging through websites, socials, and reviews to understand a prospect or competitor. NSAI does this in seconds.</div>
@@ -650,7 +655,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
       <div class="waster-card">
         <div class="waster-header">
           <div class="waster-icon">🪙</div>
-          <div class="waster-time">~3 hrs/week</div>
+          <div class="waster-time">Pure bottleneck</div>
         </div>
         <div class="waster-title">Manual Product Grading & Appraisal</div>
         <div class="waster-desc">If you deal in physical goods, coins, collectibles, or inventory — manual grading is a bottleneck. AI vision handles it.</div>
@@ -672,6 +677,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
         <div class="t-body" id="autoTerminal">
           <span class="t-cursor"></span>
         </div>
+        <div style="font-size:0.72rem;color:var(--text-muted);margin-top:10px;">Sample session — names and numbers are illustrative.</div>
       </div>
       <div>
         <div class="section-label">What We Do</div>
@@ -748,11 +754,11 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
         <h3>Run a Real Analysis</h3>
         <p>Tell NUB about your business. Get an actual AI recommendation back — live, not scripted.</p>
         <div class="demo-field">
-          <label>Your Name</label>
+          <label for="demoName">Your Name</label>
           <input type="text" id="demoName" aria-label="Your name" placeholder="John Smith" maxlength="60">
         </div>
         <div class="demo-field">
-          <label>Business Type</label>
+          <label for="demoType">Business Type</label>
           <select id="demoType" aria-label="Business type">
             <option value="">— Select your industry —</option>
             <option>Retail / E-Commerce</option>
@@ -766,11 +772,11 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
           </select>
         </div>
         <div class="demo-field">
-          <label>Biggest Challenge Right Now</label>
+          <label for="demoChallenge">Biggest Challenge Right Now</label>
           <textarea id="demoChallenge" aria-label="Your biggest challenge" placeholder="e.g. I spend too much time chasing leads that never respond..." maxlength="300"></textarea>
         </div>
         <button class="demo-submit" id="demoBtn" onclick="runDemo()">Run Live Analysis →</button>
-        <div class="demo-note">No signup. No spam. Your input goes directly to the AI — not stored, not sold.</div>
+        <div class="demo-note">No signup. No spam. Your input is sent to our AI service to generate your analysis — never sold. See our <a href="/privacy/" style="color:var(--blue2);">Privacy Policy</a>.</div>
       </div>
       <div class="demo-terminal">
         <div class="demo-t-bar">
@@ -876,7 +882,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
         <div class="prod-icon">📈</div>
         <div class="prod-cat">Trading Engine</div>
         <h3>AEGIS 2026</h3>
-        <p>Autonomous trading bot — grid trading + triangular arbitrage on Kraken. Auto-compounds every profit. Runs 24/7.</p>
+        <p>Autonomous trading bot — grid trading + triangular arbitrage on Kraken. Reinvests returns automatically, on rules you set. Runs 24/7.</p>
         <div class="prod-price" style="color:var(--green);">Free<span> forever</span></div>
         <a href="https://github.com/Go-on-now-git/aegis-engine" target="_blank" style="display:inline-block;margin-top:12px;font-size:0.72rem;color:var(--blue2);text-decoration:none;">→ View on GitHub</a>
       </div>
@@ -1126,7 +1132,7 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
       </details>
       <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:20px 24px;cursor:pointer;">
         <summary style="font-size:1rem;font-weight:700;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center;">What tasks can AI automate for my small business? <span style="color:var(--blue2);font-size:1.2rem;">+</span></summary>
-        <p style="margin-top:12px;color:var(--text-dim);line-height:1.8;font-size:0.9rem;">NUB handles: client follow-ups and email sequences, competitor and market research, meeting scheduling, data entry and reporting, social media monitoring, invoice tracking, lead qualification, and custom workflows. The average business owner saves 15–20 hours per week.</p>
+        <p style="margin-top:12px;color:var(--text-dim);line-height:1.8;font-size:0.9rem;">NUB handles: client follow-ups and email sequences, competitor and market research, meeting scheduling, data entry and reporting, social media monitoring, invoice tracking, lead qualification, and custom workflows. It takes the repetitive work off your plate.</p>
       </details>
       <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:20px 24px;cursor:pointer;">
         <summary style="font-size:1rem;font-weight:700;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center;">How much does AI automation cost for a small business? <span style="color:var(--blue2);font-size:1.2rem;">+</span></summary>
@@ -1142,12 +1148,13 @@ footer { border-top: 1px solid var(--border); padding: 44px 0; }
       </details>
       <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:20px 24px;cursor:pointer;">
         <summary style="font-size:1rem;font-weight:700;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center;">How long does setup take? <span style="color:var(--blue2);font-size:1.2rem;">+</span></summary>
-        <p style="margin-top:12px;color:var(--text-dim);line-height:1.8;font-size:0.9rem;">Under 2 hours for most users. The installer handles Node.js, PM2, and all dependencies automatically. Provide your Anthropic API key, set a PIN, and NUB starts working immediately.</p>
+        <p style="margin-top:12px;color:var(--text-dim);line-height:1.8;font-size:0.9rem;">Most users are up and running the same day. The installer handles Node.js, PM2, and all dependencies automatically. Provide your Anthropic API key, set a PIN, and NUB starts working immediately.</p>
       </details>
     </div>
   </div>
 </section>
 
+</main>
 <!-- FOOTER -->
 <footer>
   <div class="container">
@@ -1389,16 +1396,16 @@ async function runDemo() {
 function showOfflineDemo(out, name, type, challenge, btn) {
   // Smart canned responses when webhook isn't configured
   const responses = {
-    'Retail / E-Commerce': `Here's what I'd prioritize for your retail operation:\n\n1. Abandoned cart recovery sequence — most stores leave 15-30% of revenue on the floor here. A 3-email automation recovers a significant chunk.\n\n2. Post-purchase follow-up at Day 3 and Day 14. Repeat buyers are 5x cheaper to convert than new ones.\n\n3. Your challenge "${challenge.substring(0,40)}..." — this is solvable with an n8n workflow connected to your store platform. I'd have it running in under 2 hours.\n\nBottom line: you're probably leaving $800-2,000/mo on the table with manual follow-up alone.`,
-    'Restaurant / Food Service': `For your restaurant, the highest-leverage moves:\n\n1. Review response automation — Google reviews unanswered past 48hrs kill your ranking. Auto-respond with personalized templates.\n\n2. Reservation/no-show follow-up — an automated SMS sequence cuts no-shows by ~30%.\n\n3. Re-engagement for lapsed customers — anyone who hasn't visited in 45 days gets a targeted offer. Zero manual work.\n\nYour challenge: "${challenge.substring(0,50)}..." — I'd route this through a Telegram bot so you're notified instantly, with auto-triage built in.`,
-    'default': `Based on what you've shared:\n\nYour challenge — "${challenge.substring(0,60)}..." — breaks down into two components: the repetitive execution (which AI handles) and the judgment calls (which stay with you).\n\nHighest-priority move: build a triage system. Every task that comes in gets categorized automatically — urgent/actionable/informational. That alone eliminates the cognitive load of deciding what matters.\n\nFor ${type || 'your business'}, the fastest win is usually automating your outbound follow-up sequence. Most businesses I analyze are following up manually 2-3x less than they should. An automated 5-touch sequence running in the background changes that overnight.\n\nWant to go deeper? Hit the contact link below.`
+    'Retail / E-Commerce': `Here's what I'd prioritize for your retail operation:\n\n1. Abandoned cart recovery sequence — a 3-email automation that catches buyers who left mid-checkout and brings them back.\n\n2. Post-purchase follow-up at Day 3 and Day 14. Repeat buyers already trust you — a timed check-in keeps you in front of them.\n\n3. Your challenge "${challenge.substring(0,40)}..." — this is solvable with an n8n workflow connected to your store platform. That's a straightforward build.\n\nBottom line: manual follow-up is the leak. Automate it and it stops.`,
+    'Restaurant / Food Service': `For your restaurant, the highest-leverage moves:\n\n1. Review response automation — Google reviews that sit unanswered hurt your ranking. Auto-respond with personalized templates.\n\n2. Reservation/no-show follow-up — an automated SMS sequence reminds guests ahead of their slot, so fewer tables sit empty.\n\n3. Re-engagement for lapsed customers — anyone who hasn't visited in 45 days gets a targeted offer. Zero manual work.\n\nYour challenge: "${challenge.substring(0,50)}..." — I'd route this through a Telegram bot so you're notified instantly, with auto-triage built in.`,
+    'default': `Based on what you've shared:\n\nYour challenge — "${challenge.substring(0,60)}..." — breaks down into two components: the repetitive execution (which AI handles) and the judgment calls (which stay with you).\n\nHighest-priority move: build a triage system. Every task that comes in gets categorized automatically — urgent/actionable/informational. That alone eliminates the cognitive load of deciding what matters.\n\nFor ${type || 'your business'}, the fastest win is usually automating your outbound follow-up sequence. Most businesses I look at follow up by hand, and not nearly as often as they should. An automated 5-touch sequence running in the background changes that overnight.\n\nWant to go deeper? Hit the contact link below.`
   };
 
   const response = responses[type] || responses['default'];
 
   const label = document.createElement('div');
   label.style.cssText = 'color:var(--orange);font-family:ui-monospace,Menlo,monospace;font-size:0.78rem;line-height:1.9;';
-  label.textContent = '⚠ Demo mode (webhook offline) — showing pre-analyzed response:';
+  label.textContent = '⚠ Sample output — illustrative, not a result:';
   out.appendChild(label);
   out.appendChild(document.createElement('br'));
 
@@ -1447,6 +1454,8 @@ function showOfflineDemo(out, name, type, challenge, btn) {
 #nub-typing span:nth-child(2){animation-delay:.2s;}
 #nub-typing span:nth-child(3){animation-delay:.4s;}
 @keyframes nubDot{0%,80%,100%{transform:scale(0.8);opacity:.5}40%{transform:scale(1.1);opacity:1}}
+#nub-notice{padding:8px 14px;font-size:0.68rem;line-height:1.5;color:#8E94A8;border-top:1px solid rgba(92,142,253,0.08);}
+#nub-notice a{color:#9DB9FE;text-decoration:underline;}
 #nub-input-row{display:flex;gap:8px;padding:10px 12px 12px;border-top:1px solid rgba(92,142,253,0.08);}
 #nub-input{flex:1;background:#262B35;border:1px solid rgba(92,142,253,0.15);border-radius:10px;padding:9px 12px;color:#F7F2EC;font-size:0.82rem;font-family:inherit;outline:none;transition:border-color .15s;}
 #nub-input:focus{border-color:rgba(92,142,253,0.4);}
@@ -1476,6 +1485,7 @@ function showOfflineDemo(out, name, type, challenge, btn) {
     <div id="nub-msgs"></div>
     <div id="nub-routes" style="display:none;"></div>
     <div id="nub-escalate">Need a human? <a href="mailto:nub@nsai.tech">nub@nsai.tech</a></div>
+    <div id="nub-notice">Messages go to our AI service to generate replies. Don't share passwords or payment details. See our <a href="/privacy/">Privacy Policy</a>.</div>
     <div id="nub-input-row">
       <input id="nub-input" type="text" aria-label="Ask NUB anything" placeholder="Ask NUB anything..." maxlength="400" onkeydown="if(event.key==='Enter')nubSend()">
       <button id="nub-send" onclick="nubSend()">&#10148;</button>

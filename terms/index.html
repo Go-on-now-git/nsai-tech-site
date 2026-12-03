@@ -11,7 +11,7 @@
 <style>
   :root {
     --bg: #1A1D24; --bg-card: #20242D; --border: rgba(92,142,253,0.14);
-    --text: #F7F2EC; --text-dim: #B4AC9E; --text-muted: #948C7E;
+    --text: #F7F2EC; --text-dim: #B4AC9E; --text-muted: #D8D4C8;
     --blue: #5C8EFD; --blue2: #9DB9FE; --deep: #1E3FA0;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -41,9 +41,13 @@
   .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
   .footer-links a { font-size: 0.82rem; color: var(--text-muted); text-decoration: none; }
   .footer-links a:hover { color: var(--blue2); }
+  .skip-link { position: absolute; left: -9999px; top: 0; background: var(--deep); color: #fff; padding: 10px 18px; z-index: 200; border-radius: 0 0 8px 0; font-size: 0.85rem; font-weight: 700; }
+  .skip-link:focus { left: 0; }
+  :focus-visible { outline: 2px solid #5C8EFD !important; outline-offset: 2px; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <nav>
   <div class="nav-inner">
     <a class="logo" href="/">nsai<span style="color:var(--blue)">.</span><span class="logo-sub">Not So Artificial Intelligence</span></a>
@@ -55,7 +59,7 @@
     </div>
   </div>
 </nav>
-<main>
+<main id="main">
   <div class="container">
     <div class="kicker">Not So Holdings LLC</div>
     <h1>Terms of Service</h1>
@@ -75,7 +79,10 @@
     </ul>
 
     <h2>Products and payments</h2>
-    <p>Digital products are sold and delivered through Gumroad (notsoinc.gumroad.com). Your purchase there is also covered by Gumroad's own terms. Payments for services are handled under the written agreement for that engagement. We do not take or store full payment card numbers on this site.</p>
+    <p>Digital products are sold and delivered through Gumroad (notsoinc.gumroad.com), and some can also be bought through PayPal buttons on this site. Your purchase is also covered by Gumroad's or PayPal's own terms, depending on where you checked out. Payments for services are handled under the written agreement for that engagement. We do not take or store full payment card numbers on this site.</p>
+
+    <h2>Refunds</h2>
+    <p>Digital products are sold through Gumroad and covered by Gumroad's refund policy. For services: if we didn't deliver what you paid for, email <a href="mailto:nub@nsai.tech">nub@nsai.tech</a> and we'll make it right or refund it.</p>
 
     <h2>No guaranteed results</h2>
     <p>Automation outcomes depend on your business, your data, and your market. We describe what our systems do and show real examples, but we do not guarantee revenue, savings, rankings, or any specific result.</p>

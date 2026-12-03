@@ -243,7 +243,7 @@ h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; }
 
     <div class="card">
       <h2>⚡ Concurrent Search</h2>
-      <p>Execute all dorks in parallel (4 concurrent) via DuckDuckGo. No API keys, no rate limits, free. 15-second timeout per dork with graceful degradation.</p>
+      <p>Execute all dorks in parallel (4 concurrent) via DuckDuckGo's free search. 15-second timeout per dork with graceful degradation.</p>
     </div>
 
     <div class="card">
@@ -284,7 +284,7 @@ h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; }
       </div>
       <div class="feature-item">
         <strong>💰 Cost Optimized</strong><br>
-        Uses Haiku only (80% cheaper than Sonnet), DuckDuckGo free search
+        Uses Haiku only, DuckDuckGo free search
       </div>
       <div class="feature-item">
         <strong>🎚️ Iterate Toggle</strong><br>
@@ -409,6 +409,11 @@ python3 cli.py "your intent here" --mode iterate --output findings.json
 from dorking import dorking_loop
 result = await dorking_loop("your intent", mode="iterate", iterations=2)
     </div>
+  </section>
+
+  <section class="features">
+    <h2>Acceptable Use</h2>
+    <p style="color:#D8D4C8;">This tool is for authorized security research — systems you own, or systems you have written permission to test. Follow the law that applies where you work. Do not use it to access systems, accounts, or data without authorization.</p>
   </section>
 
   <footer>
